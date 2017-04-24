@@ -1,1 +1,1 @@
-Welcome to the feed-provider wiki!
+- Após o Clone do projeto é necessário fazer composer update para atualizar as dependências.
